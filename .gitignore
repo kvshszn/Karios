@@ -1,0 +1,60 @@
+# Unreal Engine 5 generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+!Build/*/Resources/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.code-workspace
+
+# Compiled binaries
+*.o
+*.obj
+*.pdb
+*.dll
+*.lib
+*.exp
+*.a
+*.so
+*.dylib
+*.exe
+
+# Hot reload
+HotReloadHistory
+*.generated.h
+*.generated.cpp
+
+# Packaging
+Packaged/
+*.ipa
+*.apk
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Plugin binaries
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# Log files
+*.log
+Logs/
+
+# Crash reports
+CrashReportClient/
